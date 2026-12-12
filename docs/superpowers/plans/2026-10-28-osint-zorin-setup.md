@@ -14,7 +14,7 @@
 - Tools: blackbird, holehe, CrossLinked, metagoofil, spiderfoot, social-analyzer, pryingdeep (optional via `SKIP_PRYINGDEEP`).
 - Default install root: `$HOME/osint` with `tools/`, `venvs/`, `bin/`, `output/`, `logs/`.
 - Env: `INSTALL_ROOT`, `SKIP_PRYINGDEEP`, `SKIP_SOCIAL_NODE`, `PYTHON_PREFERRED` (default `3.12`), `GITHUB_OWNER` (default `wilcox101-maker`).
-- Educational / authorized-use disclaimer at top of README; MIT Copyright 2026 Dale Wilcox.
+- Educational / authorized-use disclaimer at top of README; MIT Copyright 2026 wilcox101-maker.
 - Shell scripts must be mode `100755` in git; no PowerShell / WSL-only files.
 - Prefer patterns from `/workspace/osint-wsl-setup/install-osint-wsl.sh` (or fetch from GitHub) when adapting logic.
 
@@ -26,7 +26,7 @@
 | `install-osint-zorin.sh` | AIO: deps + clones + venvs + wrappers + PATH + smoke |
 | `holehe-used` | Standalone holehe `--only-used` helper (also written into `bin/` by AIO) |
 | `README.md` | Zorin install/run docs |
-| `LICENSE` | MIT Dale Wilcox 2026 |
+| `LICENSE` | MIT wilcox101-maker 2026 |
 | `CONTRIBUTING.md` | PR notes |
 | `.gitignore` / `.gitattributes` | Exclude clones/venvs/secrets; LF for scripts |
 | `docs/superpowers/specs/2026-10-28-osint-zorin-setup-design.md` | Approved design (already drafted under `/workspace/osint-zorin-setup/`) |
@@ -53,7 +53,7 @@ If `wilcox101-maker/osint-zorin-setup` does not exist, create it public via `gh 
 
 - [ ] **Step 2: Write LICENSE**
 
-Use MIT, Copyright (c) 2026 Dale Wilcox (same text as `osint-wsl-setup/LICENSE`).
+Use MIT, Copyright (c) 2026 wilcox101-maker (same text as `osint-wsl-setup/LICENSE`).
 
 - [ ] **Step 3: Write `.gitignore`**
 

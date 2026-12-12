@@ -6,7 +6,7 @@
 
 ## Goal
 
-Deliver an all-in-one installer for Dale’s seven OSINT forks on Zorin OS (detect and support the running release, including Zorin 18), plus a thin dependency-only helper. Leave `osint-wsl-setup` unchanged.
+Deliver an all-in-one installer for the owner’s seven OSINT forks on Zorin OS (detect and support the running release, including Zorin 18), plus a thin dependency-only helper. Leave `osint-wsl-setup` unchanged.
 
 Educational / authorized use only. Upstream tools keep their own licenses.
 
@@ -34,7 +34,7 @@ osint-zorin-setup/
   install-deps.sh          # system packages (+ deadsnakes when needed)
   holehe-used              # wrapper (mode 0755)
   README.md
-  LICENSE                  # MIT, Copyright 2026 Dale Wilcox
+  LICENSE                  # MIT, Copyright 2026 wilcox101-maker
   CONTRIBUTING.md
   .gitignore               # clones, venvs, scan output, secrets
   .gitattributes
